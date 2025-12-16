@@ -1,1 +1,1 @@
-[rentgen.io](https://rentgen.io/) | [Download](https://github.com/LiudasJan/Rentgen/releases/latest) | Repo
+| [rentgen.io](https://rentgen.io/) | [Download](https://github.com/LiudasJan/Rentgen/releases/latest) | [Repo](https://github.com/LiudasJan/Rentgen) | 
