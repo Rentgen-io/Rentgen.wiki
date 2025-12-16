@@ -1,1 +1,1 @@
-| [rentgen.io](https://rentgen.io/) | [Download](https://github.com/LiudasJan/Rentgen/releases/latest) | [Repo](https://github.com/LiudasJan/Rentgen) | 
+| [rentgen.io](https://rentgen.io/) | [Download](https://github.com/LiudasJan/Rentgen/releases/latest) | [Repo](https://github.com/LiudasJan/Rentgen) | [Issues](https://github.com/LiudasJan/Rentgen/issues) | Quick Start |
