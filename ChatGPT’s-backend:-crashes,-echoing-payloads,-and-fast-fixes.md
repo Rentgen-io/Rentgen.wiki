@@ -23,7 +23,7 @@ A few days later, the 500 disappeared. The endpoint now handles the condition gr
 
 After the crash was fixed, invalid payloads started returning: `422 Unprocessable Entity` plus the full original user input (including all 10 MB)
 
-![alt](https://media.licdn.com/dms/image/v2/D4D12AQFGf48aR8-BnQ/article-inline_image-shrink_1000_1488/B4DZp.pn6MJIAY-/0/1763061436081?e=1767225600&v=beta&t=2WcITHn436QbY_f5tnPAonC7mepdMn9wU31wPiSxr14)
+![alt](https://media.licdn.com/dms/image/v2/D4D12AQFGf48aR8-BnQ/article-inline_image-shrink_1000_1488/B4DZp.pn6MJIAY-/0/1763061436081?e=1769040000&v=beta&t=wZ3ENJ195v44fNXuztINxm18qVVc8kTDgDonCoPs7gg)
 
 This is a well-known anti-pattern for three reasons:
 
