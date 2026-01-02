@@ -9,7 +9,7 @@ Endpoint: https://chatgpt.com/backend-api/f/conversation/prepare
 
 **Results overview:**
 
-![overview](https://media.licdn.com/dms/image/v2/D4D12AQHg4vDIjT3X3g/article-inline_image-shrink_1500_2232/B4DZnc6JjgHsAU-/0/1760347856986?e=1767225600&v=beta&t=gDn0Yo9UB16vNoyL_AWkvuroS9-XtQV-fqRZYNXrqTQ)
+![overview](https://media.licdn.com/dms/image/v2/D4D12AQHg4vDIjT3X3g/article-inline_image-shrink_1500_2232/B4DZnc6JjgHsAU-/0/1760347856986?e=1769040000&v=beta&t=OOrLurTXgd7Cm4Ox80Tdf0Xy2IC1lXAScG4-G2AiUyE)
 
 ## 1. Large payloads caused a backend 500
 
