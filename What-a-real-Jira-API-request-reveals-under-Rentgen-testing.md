@@ -17,6 +17,7 @@ POST https://rentgen.atlassian.net/rest/api/3/issue?updateHistory=true&applyDefa
 ```
 
 # First impression: the basics are solid
+![overview](https://rentgen.io/assets/api-stories/rentgen-Atlassian-security-test-results.jpg)
 Jira API request used as input for Rentgen
 Rentgen Security Tests
 Most recommended security headers are there. That’s good. That’s expected from Atlassian.
@@ -51,6 +52,7 @@ Yes, 400 technically says “the request is bad”. But the problem is how the s
 A proper implementation should reject immediately, drop the payload early, and return 413 without processing. This is a performance and resilience issue, not just semantics.
 
 # Performance
+![overview](https://rentgen.io/assets/api-stories/attlasian-performance-rentgen-test.jpg)
 Jira API request used as input for Rentgen
 Rentgen Performance Insights
 Median response time is ~370 ms — perfectly fine. But with just 10 concurrent users, p50 jumps to 1331 ms and p90/p95 climb even higher. That doesn’t mean Jira is “slow”, but it does mean something interesting is happening under concurrency — and it’s worth digging deeper.
@@ -60,6 +62,7 @@ This is always the most interesting part.
 
 **Automatic trimming test**
 Rentgen automatically checks whether input values are trimmed: if trimming works — the test passes; if trimming fails — it fails; if the value doesn’t come back in the response — Rentgen flags it as manual verification needed.
+![overview](https://rentgen.io/assets/api-stories/rentgen-data-driven-trimming-tests.jpg)
 
 Jira API request used as input for Rentgen
 Rentgen Trimm Test
@@ -67,6 +70,7 @@ In this case:
 
 body.fields.summary = " rentgen test 123 "
 Result: informational. So I checked the UI. And yes — the value is not trimmed.
+![overview](https://rentgen.io/assets/api-stories/attlasian-not-trimmed-value.jpg)
 
 Jira API request used as input for Rentgen
 Rentgen Trimm Test
