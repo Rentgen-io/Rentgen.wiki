@@ -6,7 +6,9 @@ This is one of those things.
 
 # The Test
 No Sensitive Server Headers
+
 Server Header Does Not Expose Version
+![overview](https://rentgen.io/assets/api-stories/%20No-Sensitive-Server-Headers.jpg)
 
 Rentgen flow: cURL in, tests out
 Server Header Does Not Expose Version
