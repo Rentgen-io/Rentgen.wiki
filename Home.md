@@ -69,5 +69,7 @@ Use the results to identify edge cases, bugs, API weaknesses, and missing valida
 ## You’re done
 From a single cURL request, Rentgen gives you full visibility into API behavior — without scripting and without manual test writing.
 
+[Read more API stories in Rentgen API stories page](https://rentgen.io/api-stories/) 
+
 
 Give a [star](https://github.com/LiudasJan/Rentgen/stargazers) if you like a tool and idea.
