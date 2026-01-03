@@ -22,4 +22,4 @@ This issue was found in a major API (ChatGPT API) and fixed within a day after r
 **Why this check exists in Rentgen**  
 Ensures oversized requests are rejected properly, protecting your API from unnecessary work and obvious DoS vectors.
 
-[Read the full story on rentgen.io →](https://rentgen.io/large-payload-handling)
+Read the full story on rentgen.io → https://rentgen.io/api-stories/large-payload-handling.html
