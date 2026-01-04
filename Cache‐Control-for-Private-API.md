@@ -40,4 +40,4 @@ Disable caching explicitly for private endpoints:
 Because simple, boring mistakes cause real incidents.  
 This check is fast, easy to fix, and high impact when missed.
 
-[Read the full story on rentgen.io →](https://rentgen.io/api-stories/cache-control-for-private-api.html)
+Read the full story on rentgen.io → https://rentgen.io/api-stories/cache-control-for-private-api.html
