@@ -12,8 +12,7 @@ If a valid OPTIONS request returns `400 Bad Request`, the API is not speaking HT
 - **Result:** 🔴 Fail
 
 **Why this is a fail (not a warning)**  
-OPTIONS is part of baseline HTTP semantics for REST-style APIs.  
-Returning `400` for a syntactically valid request is a protocol smell that causes:
+OPTIONS is part of baseline HTTP semantics for REST-style APIs. Returning `400` for a syntactically valid request is a protocol smell that causes:
 - failing CORS preflight requests
 - confused SDKs, gateways, and proxies
 - inconsistent method and authorization handling
@@ -35,8 +34,7 @@ Any API consumed by:
 The more infrastructure layers involved, the harder this issue is to debug.
 
 **When it can be ignored**  
-Only if the service is not HTTP-facing and does not rely on HTTP semantics.  
-If an API uses HTTP and calls itself REST-ish, OPTIONS handling is not optional.
+Only if the service is not HTTP-facing and does not rely on HTTP semantics. If an API uses HTTP and calls itself REST-ish, OPTIONS handling is not optional.
 
 **Common causes**  
 - routing rules that only allow GET/POST/PUT/DELETE  
@@ -52,7 +50,6 @@ If an API uses HTTP and calls itself REST-ish, OPTIONS handling is not optional.
 No business logic is required — only correct capability responses.
 
 **Why this check exists in Rentgen**  
-Because broken method handling creates long, pointless debugging cycles.  
-Rentgen treats OPTIONS as a baseline protocol requirement, not a nice-to-have.
+Because broken method handling creates long, pointless debugging cycles. Rentgen treats OPTIONS as a baseline protocol requirement, not a nice-to-have.
 
 Read the full story on rentgen.io → https://rentgen.io/api-stories/options-method-handling.html
