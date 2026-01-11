@@ -1,5 +1,3 @@
-**Rentgen API Stories · January 2026**
-
 This check looks at how an API is exposed to browsers by inspecting its CORS configuration.
 It does not judge security. It answers a more fundamental question: is this API meant to be private or public?
 
