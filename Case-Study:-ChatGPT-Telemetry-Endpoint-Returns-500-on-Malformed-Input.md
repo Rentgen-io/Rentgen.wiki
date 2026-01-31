@@ -5,6 +5,8 @@ No guessing.
 One copied cURL.  
 One minute.
 
+![overview](https://rentgen.io/assets/api-stories/chatGpt-rentgen-test-flow.gif)
+
 ---
 
 ## What was tested
